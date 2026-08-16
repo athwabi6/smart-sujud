@@ -1,0 +1,6 @@
+{
+  "name": "نظام نور السجدة الذكي | Smart Sujud Lighting System",
+  "description": "منظومة تقنية وهندسية ذكية ومحاكاة حية متكاملة لربط تلاوة آيات سجود التلاوة بالإضاءة التفاعلية في الحرم المكي الشريف لتنبيه المأمومين بسلاسة ووقار",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
